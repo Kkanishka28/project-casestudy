@@ -1,0 +1,77 @@
+:host ::ng-deep .mat-mdc-standard-chip {
+    --mdc-chip-elevated-container-color: transpaterent;
+    border: 1px solid #525252;
+    border-radius: 35px;
+    padding: 2rem;
+}
+
+:host ::ng-deep .mat-mdc-standard-chip .mdc-evolution-chip__text-label {
+    font-size: 24px;
+}
+
+:host ::ng-deep .mat-mdc-standard-chip.mdc-evolution-chip--selected:not(.mdc-evolution-chip--disabled) {
+    background-color: #1476F2 !important;
+    border-color: #1476F2;
+}
+
+:host ::ng-deep .mdc-evolution-chip-set__chips {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
+    gap: 5;
+}
+
+:host ::ng-deep .mdc-evolution-chip-set__chips::-webkit-scrollbar {
+    display: none;
+}
+
+.chip-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+/* Chip wrapper with fade-in mask effect */
+.chip-wrapper {
+    position: relative;
+    overflow-x: scroll;
+    flex-grow: 1;
+    display: flex;
+    flex-wrap: nowrap;
+    padding: 1rem;
+    mask-image: linear-gradient(to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 1) 3%, rgba(255, 255, 255, 1) 85%, rgba(255, 255, 255, 0));
+}
+
+.chip-wrapper::-webkit-scrollbar {
+    display: none; /* Hide the scrollbar */
+}
+.card-section{margin-top: 80px; margin-bottom: 110px;}
+
+/* Scroll buttons */
+.scroll-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: transparent;
+    border: none;
+    font-size: 2rem;
+    cursor: pointer;
+    z-index: 10;
+    opacity: 0.7;
+}
+
+.scroll-btn:hover {
+    opacity: 1;
+}
+
+.scroll-btn.left {
+    left: 0;
+}
+
+.scroll-btn.right {
+    right: 0;
+}
+
+.scroll-btn:focus {
+    outline: none;
+}

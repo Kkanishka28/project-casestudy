@@ -1,0 +1,27 @@
+<div class="container chip-container px-3">
+    <!-- Left Scroll Button -->
+    <button class="scroll-btn left" (click)="scrollLeft()">
+        &#8249; <!-- Left arrow icon -->
+    </button>
+    <!-- Chip Set -->
+    <div class="chip-wrapper">
+        <mat-chip-listbox class="d-flex gap-3 ms-3" multiple="false" (change)="selected($event)">
+            <mat-chip-option class="me-3" selected>All</mat-chip-option>
+            <mat-chip-option class="me-3">App Modernization</mat-chip-option>
+            <mat-chip-option class="me-3">Blockchain</mat-chip-option>
+            <mat-chip-option class="me-3">Generative AI</mat-chip-option>
+            <mat-chip-option class="me-3">Data Analytics</mat-chip-option>
+        </mat-chip-listbox>
+    </div>
+    <!-- Right Scroll Button -->
+    <button class="scroll-btn right" (click)="scrollRight()">
+        &#8250; <!-- Right arrow icon -->
+    </button>
+</div> 
+
+<div class="container card-section d-flex flex-wrap gap-5 justify-content-center align-items-center">
+    @for (item of [1,2,3,4,5,6,7,8,9]; track
+     $index) {
+        <app-card></app-card>
+    }
+</div>

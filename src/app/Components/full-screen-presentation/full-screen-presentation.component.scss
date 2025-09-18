@@ -1,0 +1,21 @@
+.full-screen{
+    background-color: rgb(70 70 70);
+    height: 100vh;
+}
+.top-50{
+    margin-top: 20px;
+}
+.case-study-carousel{width: 82%;
+    @media screen and (max-width : 600px) {
+        width: 100%;
+    }
+    @media screen and (max-width : 1250px) {
+        width: 88%;
+    }
+}
+.slide-button{
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid #D4D4D4;
+}
+.text-color{color: #f9f9f9c4;}

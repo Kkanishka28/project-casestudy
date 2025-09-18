@@ -1,0 +1,33 @@
+<nav class="position-fixed top-0 nav w-100">
+    <div class="container max-width position-relative d-flex align-items-center justify-content-between px-4">
+        <div class="logo d-flex align-items-center">
+            <img src="/assets/logo/blueLogo.png" class="img-fluid w-100" alt="">
+        </div>
+
+        <button mat-fab color="primary" class="d-block d-md-none border-0 bg-transparent"
+            (click)="showContacts = !showContacts;">
+            <i class="bi bi-list fs-1"></i>
+        </button>
+
+        @if (showContacts) {
+        <div [ngClass]="{'show-menu': showContacts}"
+            class="mobile-menu position-absolute flex-column d-md-none bg-white ps-1 py-2 rounded-3">
+            <p class="p-3 m-0 cur-pointer hover-an"><i class="bi bi-linkedin fs-6 me-2"></i> LinkedIn</p>
+            <p class="p-3 m-0 cur-pointer hover-an"><i class="bi bi-telephone-fill fs-6 me-2"></i> Phone</p>
+            <p class="p-3 m-0 cur-pointer hover-an"><i class="bi bi-envelope-fill fs-6 me-2"></i> Mail</p>
+        </div>
+        }
+
+        <div class="contact align-items-center gap-2 d-none d-md-flex   ">
+            <button mat-icon-button class="rounded-circle icon-button">
+                <i class="bi bi-linkedin fs-6"></i>
+            </button>
+            <button mat-icon-button class="rounded-circle icon-button">
+                <i class="bi bi-envelope-fill fs-6"></i>
+            </button>
+            <button mat-icon-button class="rounded-circle icon-button">
+                <i class="bi bi-telephone-fill fs-6"></i>
+            </button>
+        </div>
+    </div>
+</nav>

@@ -1,0 +1,41 @@
+.case-study{
+    margin-top: 70px;
+}
+.case-study-carousel{width: 85%;
+    @media screen and (max-width : 500px) {
+        width: 100%;
+    }
+}
+.shadow-card{box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;}
+.bottom-50{
+    margin-bottom: 50px;
+}
+.slide-button{
+    width: 2.5rem;
+    height: 2.5rem;
+    border: 1px solid #D4D4D4;
+}
+.text-desc{
+    font-size: clamp(16px, 4vw, 21px);
+    line-height: clamp(28px, 4vw, 34px);
+}
+.button-text{font-size: clamp(14px, 3vw, 24px)}
+.full-screen-carousel {
+    width: 100vw !important;
+    // position: absolute;
+    // display: flex;
+    // align-items: center;
+    // justify-content: center;
+    // position: fixed;
+    // top: 0;
+    // left: 0;
+    // width: 90vw;
+    // z-index: 1050;
+    // background-color: rgba(0, 0, 0, 0.6); /* Black with 0.6 opacity */
+    // overflow: hidden;
+}
+
+.full-screen-carousel .carousel-inner img {
+    // height: 100vh;
+    // object-fit: cover;
+}

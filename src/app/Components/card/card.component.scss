@@ -1,0 +1,16 @@
+.example-card {
+    max-width: 355px;
+    max-height: 415;
+    cursor: pointer;
+}
+.card-image{width: 100%; max-height: 199px;}
+
+.example-header-image {
+    background-image: url('https://material.angular.io/assets/img/examples/shiba1.jpg');
+    background-size: cover;
+}
+:host ::ng-deep .mat-mdc-card {
+    border-radius: 14px;
+}
+.card-heading-text{font-size: 17px; font-weight: 500;line-height: 24px; margin-bottom: 10px !important;}
+.card-text{font-size: 13px; font-weight: 400;line-height: 20px; margin-bottom: 12px;color: #334155;}
